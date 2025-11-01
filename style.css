@@ -1,0 +1,14 @@
+h1{
+    text-align: center;
+}
+table,td,tr,th{
+margin-left: 250px;
+    border: 2px solid black;
+    width: 900px;
+    height: 20px;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+.red{
+    background: #e61414;
+}
